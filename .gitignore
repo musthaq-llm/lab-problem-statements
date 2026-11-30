@@ -1,0 +1,24 @@
+# Secrets: never commit these
+.env
+*.env
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Student outputs stay on the student's computer
+**/results/*
+!**/results/.gitkeep
+
+# Claude Code personal settings
+.claude/settings.local.json
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*

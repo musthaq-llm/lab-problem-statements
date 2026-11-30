@@ -1,0 +1,34 @@
+{
+  "status": "PLACEHOLDER",
+  "note": "Not official scoring rules. Replace every null with a company-approved value, then change status to OFFICIAL.",
+  "total_method": null,
+  "no_evidence_rule": null,
+  "criteria": {
+    "Character": {
+      "weight": null,
+      "levels": { "1": null, "2": null, "3": null, "4": null, "5": null }
+    },
+    "Capacity": {
+      "weight": null,
+      "levels": { "1": null, "2": null, "3": null, "4": null, "5": null }
+    },
+    "Capital": {
+      "weight": null,
+      "levels": { "1": null, "2": null, "3": null, "4": null, "5": null }
+    },
+    "Collateral": {
+      "weight": null,
+      "levels": { "1": null, "2": null, "3": null, "4": null, "5": null }
+    },
+    "Conditions": {
+      "weight": null,
+      "levels": { "1": null, "2": null, "3": null, "4": null, "5": null }
+    }
+  },
+  "decision_ranges": {
+    "Approve": { "min": null, "max": null },
+    "Approve with Conditions": { "min": null, "max": null },
+    "Refer": { "min": null, "max": null },
+    "Decline": { "min": null, "max": null }
+  }
+}
