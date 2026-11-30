@@ -27,4 +27,4 @@
 | Resumes (PDF and DOCX) | Sample, fictional data |
 | `scoring_guidelines.json` and job role | Sample rules, not yet approved by the company |
 | `result_template.json` and `resume_01_example.json` | Sample, based on the sample rules |
-| `lab_prompts.md` | Supporting material |
+| `lab_prompts.md` and `Lab_3.docx` | Supporting material, based on the sample rules |

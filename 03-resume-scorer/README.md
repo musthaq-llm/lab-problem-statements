@@ -2,6 +2,8 @@
 
 Use Claude Code Desktop to build a tool that scores a resume the same way every time.
 
+For the student manual, open [Lab_3.docx](Lab_3.docx).
+
 ## Requirements
 
 | Task | Your tool must |
@@ -21,6 +23,7 @@ Use Claude Code Desktop to build a tool that scores a resume the same way every 
 
 | File | Purpose |
 |---|---|
+| `Lab_3.docx` | Student manual |
 | `sample-resumes/` | Five fictional resumes (PDF and DOCX) |
 | `configuration/scoring_guidelines.json` | Sample scoring rules |
 | `output-format/` | Result template and one example |
