@@ -2,6 +2,8 @@
 
 Get every tool ready before starting the other labs.
 
+For steps with screenshots, open [Lab_1.docx](Lab_1.docx).
+
 ## Requirements
 
 | Task | You must |
@@ -23,6 +25,7 @@ Get every tool ready before starting the other labs.
 
 | File | Purpose |
 |---|---|
+| `Lab_1.docx` | Step-by-step guide |
 | `python-api-test/main.py` | Test prompt for task 1.3 |
 | `python-api-test/requirements.txt` | Python packages |
 | `python-api-test/.env.example` | Example settings file |
@@ -41,8 +44,8 @@ cd lab-problem-statements/01-setup-lab
    - [Windows](https://claude.ai/claude-code/desktop-download?platform=win-x64)
    - [macOS](https://claude.ai/claude-code/desktop-download?platform=mac)
 2. Open Claude and sign in.
-3. Select the **Code** tab.
-4. Under the prompt box, choose **Local**, then open the `01-setup-lab` folder.
+3. Select the **Code** tab (the **</>** icon).
+4. Under the prompt box, choose **This computer**, then select **Choose folder** and open `01-setup-lab`.
 5. Ask: `What files are in this folder?`
 
 ## 1.2 Claude Code command line
@@ -61,7 +64,7 @@ cd lab-problem-statements/01-setup-lab
    curl -fsSL https://claude.ai/install.sh | bash
    ```
 
-2. Open a new terminal in the `01-setup-lab` folder and check the installation:
+2. If you see a PATH message, follow step 1.2.4 in `Lab_1.docx`. Then open a new terminal in the `01-setup-lab` folder and check the installation:
 
    ```
    claude --version

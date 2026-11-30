@@ -2,6 +2,8 @@
 
 A Streamlit web app that scores a loan application against the Five C's of credit, the same way every time.
 
+For steps with screenshots, open [Lab_2.docx](Lab_2.docx).
+
 ## Requirements
 
 | Task | The app must |
@@ -54,6 +56,7 @@ Evaluate all five applications as PDF and DOCX. Check tasks 2.1 to 2.6 for each 
 
 | File | Purpose |
 |---|---|
+| `Lab_2.docx` | Step-by-step guide |
 | `Lab_2.ipynb` | Starts the app in Colab |
 | `app.py` | Page header and sidebar |
 | `src/main.py` | Main screen |
