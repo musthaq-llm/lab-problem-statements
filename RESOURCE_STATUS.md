@@ -1,5 +1,12 @@
 # Resource status
 
+## Lab 01: Setup Lab
+
+| Resource | Status |
+|---|---|
+| Tasks 1.1 to 1.4 | Official |
+| API test script and Colab notebook | Supporting material |
+
 ## Lab 02: Loan Evaluator
 
 | Resource | Status |

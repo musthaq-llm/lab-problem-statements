@@ -6,6 +6,7 @@ Practical lab exercises for university students using Claude.
 
 | Lab | Folder |
 |---|---|
+| 01 Setup Lab | [01-setup-lab](01-setup-lab/README.md) |
 | 02 Loan Evaluator | [02-loan-evaluator](02-loan-evaluator/README.md) |
 
 ## Get started
