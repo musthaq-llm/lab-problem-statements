@@ -1,25 +1,22 @@
-"""Tasks 2.3 to 2.6: Total, decision and evidence check.
+"""Tasks 2.3 to 2.5: Total and decision.
 
 This file uses plain Python, so the same scores always give the same answer.
-Do not ask Claude to do these steps when the app runs.
 """
 
 
 def calculate_total(scores, rubric):
     """Task 2.3: Return the weighted total out of 100."""
-    # TODO: Follow "total_method" in rubric.json.
-    raise NotImplementedError("Task 2.3 is not built yet.")
+    total = 0
+    for name, criterion in rubric["criteria"].items():
+        total += scores[name]["score"] / 5 * criterion["weight"]
+    return round(total, 2)
 
 
 def choose_decision(scores, total, rubric):
     """Tasks 2.4 and 2.5: Return the decision."""
-    # TODO: If Capacity scores 1, return "Decline".
-    # TODO: Otherwise, use "decision_ranges" in rubric.json.
-    raise NotImplementedError("Tasks 2.4 and 2.5 are not built yet.")
-
-
-def evidence_is_in_document(evidence, document_text):
-    """Task 2.6: Return True if the evidence sentence is in the document."""
-    # TODO: Ignore differences in spaces and line breaks.
-    # TODO: Think about what to do with "No evidence found".
-    raise NotImplementedError("Task 2.6 is not built yet.")
+    if scores["Capacity"]["score"] == 1:
+        return "Decline"
+    for decision, limits in rubric["decision_ranges"].items():
+        if limits.get("at_least", 0) <= total < limits.get("less_than", 101):
+            return decision
+    raise ValueError(f"No decision found for total {total}.")
