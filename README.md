@@ -8,6 +8,7 @@ Practical lab exercises for university students using Claude.
 |---|---|
 | 01 Setup Lab | [01-setup-lab](01-setup-lab/README.md) |
 | 02 Loan Evaluator | [02-loan-evaluator](02-loan-evaluator/README.md) |
+| 03 Resume Scorer | [03-resume-scorer](03-resume-scorer/README.md) |
 
 ## Get started
 

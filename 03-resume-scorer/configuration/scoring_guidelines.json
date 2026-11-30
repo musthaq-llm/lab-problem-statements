@@ -1,0 +1,41 @@
+{
+  "status": "SAMPLE",
+  "note": "Sample rules for classroom practice only. These are not official hiring rules.",
+  "job_role": "Junior Data Analyst",
+  "how_to_score": "Use only the facts in the resume. For each area, use the level that matches.",
+  "do_not_use": "Do not use name, gender, age, photo, nationality, religion, marital status or address.",
+  "no_evidence_rule": "If the resume has no sentence for an area, give a score of 1 and show 'No evidence found' as the evidence.",
+  "total_method": "Add the three scores to get the total out of 15.",
+  "areas": {
+    "Experience": {
+      "measure": "Total time in data analysis work, including internships. Do not count other work.",
+      "levels": {
+        "1": "None.",
+        "2": "Less than 1 year.",
+        "3": "1 year to less than 2 years.",
+        "4": "2 years to less than 4 years.",
+        "5": "4 years or more."
+      }
+    },
+    "Skills": {
+      "measure": "Number of these skills listed in the resume: SQL, Python, Excel, Power BI, Statistics.",
+      "levels": {
+        "1": "0 or 1 skill.",
+        "2": "2 skills.",
+        "3": "3 skills.",
+        "4": "4 skills.",
+        "5": "5 skills."
+      }
+    },
+    "Education": {
+      "measure": "Highest completed qualification. Related fields are computer science, information technology, data science, statistics and mathematics.",
+      "levels": {
+        "1": "No diploma or degree.",
+        "2": "Diploma in any field.",
+        "3": "Bachelor's or master's degree in a field that is not related.",
+        "4": "Bachelor's degree in a related field.",
+        "5": "Master's degree or higher in a related field."
+      }
+    }
+  }
+}

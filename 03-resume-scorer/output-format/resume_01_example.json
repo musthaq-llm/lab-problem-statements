@@ -1,0 +1,18 @@
+{
+  "document": "resume_01.pdf",
+  "scores": {
+    "Experience": {
+      "score": 4,
+      "evidence": "Worked for 3 years as a data analyst at Sample Retail Insights."
+    },
+    "Skills": {
+      "score": 5,
+      "evidence": "Skilled in SQL, Python, Excel, Power BI and Statistics."
+    },
+    "Education": {
+      "score": 4,
+      "evidence": "Completed a Bachelor's degree in Computer Science at Demo University."
+    }
+  },
+  "total": 13
+}
