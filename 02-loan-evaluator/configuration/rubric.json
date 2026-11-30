@@ -1,34 +1,74 @@
 {
-  "status": "PLACEHOLDER",
-  "note": "Not official scoring rules. Replace every null with a company-approved value, then change status to OFFICIAL.",
-  "total_method": null,
-  "no_evidence_rule": null,
+  "status": "SAMPLE",
+  "note": "Sample rules for classroom practice only. These are not official company or bank rules.",
+  "how_to_score": "For each criterion, start at level 1 and move up. Use the first level that matches the document.",
+  "no_evidence_rule": "If the document has no sentence for a criterion, give a score of 1 and show 'No evidence found' as the evidence.",
+  "total_method": "For each criterion, calculate score / 5 * weight. Add the five results to get the total out of 100.",
   "criteria": {
     "Character": {
-      "weight": null,
-      "levels": { "1": null, "2": null, "3": null, "4": null, "5": null }
+      "weight": 20,
+      "measure": "Payment history and business experience",
+      "levels": {
+        "1": "A payment is still unpaid, or a loan is in default.",
+        "2": "Three or more late payments, or any payment more than 30 days late.",
+        "3": "One or two late payments, each 30 days late or less and later paid in full; or no late or missed payments, with less than 3 years in business and no earlier loan repaid in full.",
+        "4": "No late or missed payments, at least 3 years in business, and no earlier loan stated as repaid in full.",
+        "5": "No late or missed payments, and at least one earlier loan repaid in full."
+      }
     },
     "Capacity": {
-      "weight": null,
-      "levels": { "1": null, "2": null, "3": null, "4": null, "5": null }
+      "weight": 30,
+      "measure": "(Existing monthly debt payments + proposed loan payment) / average monthly net income * 100",
+      "levels": {
+        "1": "More than 80 percent.",
+        "2": "More than 65 percent, up to 80 percent.",
+        "3": "More than 50 percent, up to 65 percent.",
+        "4": "More than 35 percent, up to 50 percent.",
+        "5": "35 percent or less."
+      }
     },
     "Capital": {
-      "weight": null,
-      "levels": { "1": null, "2": null, "3": null, "4": null, "5": null }
+      "weight": 15,
+      "measure": "Owner equity / loan amount * 100",
+      "levels": {
+        "1": "Less than 25 percent.",
+        "2": "25 percent to less than 50 percent.",
+        "3": "50 percent to less than 100 percent.",
+        "4": "100 percent to less than 150 percent.",
+        "5": "150 percent or more."
+      }
     },
     "Collateral": {
-      "weight": null,
-      "levels": { "1": null, "2": null, "3": null, "4": null, "5": null }
+      "weight": 20,
+      "measure": "Value of the security / loan amount * 100. If there is no valuation, use the recorded cost.",
+      "levels": {
+        "1": "Less than 50 percent.",
+        "2": "50 percent to less than 100 percent.",
+        "3": "100 percent or more, without an independent valuation.",
+        "4": "100 percent to less than 150 percent, with an independent valuation.",
+        "5": "150 percent or more, with an independent valuation."
+      }
     },
     "Conditions": {
-      "weight": null,
-      "levels": { "1": null, "2": null, "3": null, "4": null, "5": null }
+      "weight": 15,
+      "measure": "Loan purpose and market",
+      "levels": {
+        "1": "Orders, sales or demand fell by more than 20 percent.",
+        "2": "Orders, sales or demand fell by 20 percent or less; or the plan relies on a forecast with no sales yet.",
+        "3": "One customer provides 40 percent or more of revenue; or the main contract ends or is due for renewal within 12 months; or there are no signed contracts or orders and demand is not growing.",
+        "4": "Signed contracts or orders support the loan purpose, or demand is growing, but not both.",
+        "5": "Signed contracts or orders support the loan purpose, and demand is growing."
+      }
     }
   },
+  "decision_rules": [
+    "If Capacity scores 1, the decision is Decline, whatever the total is.",
+    "Otherwise, use decision_ranges."
+  ],
   "decision_ranges": {
-    "Approve": { "min": null, "max": null },
-    "Approve with Conditions": { "min": null, "max": null },
-    "Refer": { "min": null, "max": null },
-    "Decline": { "min": null, "max": null }
+    "Approve": "80 to 100",
+    "Approve with Conditions": "65 to less than 80",
+    "Refer": "50 to less than 65",
+    "Decline": "Less than 50"
   }
 }

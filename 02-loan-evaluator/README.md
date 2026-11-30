@@ -14,11 +14,11 @@ Banks score loan applications by hand against the Five C's of credit. It is slow
 
 | File | Purpose |
 |---|---|
-| `input-documents/` | Four fictional loan applications, each as PDF and DOCX |
-| `configuration/rubric.json` | Scoring rules |
+| `input-documents/` | Five fictional loan applications, each as PDF and DOCX |
+| `configuration/rubric.json` | Scoring rules, weights and decision ranges |
 | `output-format/result_template.json` | Format for your result |
 
-> **Note:** The official scoring rules are pending, so the values in `rubric.json` are empty. Do not make up values. Wait for your instructor to provide them.
+> **Note:** `rubric.json` contains sample rules for practice. Use these rules exactly as written. They are not official bank rules.
 
 ## What to build
 

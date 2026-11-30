@@ -7,4 +7,4 @@
 | Tasks 2.1 to 2.6 | Official |
 | Loan applications (PDF and DOCX) | Sample, fictional data |
 | `result_template.json` | Sample format |
-| `rubric.json` | Placeholder, official scoring rules pending |
+| `rubric.json` | Sample rules, not yet approved by the company |
