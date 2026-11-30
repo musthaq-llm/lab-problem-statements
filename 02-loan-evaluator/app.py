@@ -1,29 +1,44 @@
-"""Loan Evaluator: the Streamlit screen.
+"""Lab 2: Loan Evaluator.
 
 Run with: streamlit run app.py
 """
+import os
 from pathlib import Path
 
 import streamlit as st
+from dotenv import load_dotenv
 
-# TODO: Import your functions from src when they are ready.
-# from src.document_reader import read_document
-# from src.evaluator import score_application
-# from src.scoring import calculate_total, choose_decision, evidence_is_in_document
+from src.main import main
 
 LAB = Path(__file__).resolve().parent
+MODELS = ["claude-opus-5-5", "claude-sonnet-5-5", "claude-haiku-5-5"]
 
+load_dotenv(LAB / ".env")
 st.set_page_config(page_title="Loan Evaluator", layout="centered")
-st.image(str(LAB / "image" / "logo.png"), width=130)
-st.title("Loan Evaluator")
-st.caption("Classroom practice only. Not for real lending decisions.")
+css = (LAB / "style" / "final.css").read_text(encoding="utf-8")
+st.markdown(f"<style>{css}</style>", unsafe_allow_html=True)
 
-# TODO 1: Load the API key from .env and the rules from configuration/rubric.json.
-# TODO 2: Let the user upload one PDF or DOCX file.
-# TODO 3: Add an Evaluate button. When it is clicked, read and score the document.
-# TODO 4: Show each score and its evidence sentence.
-# TODO 5: Show the total out of 100 and the decision.
-# TODO 6: Add a button to download the result as JSON.
-# TODO 7: Show a clear message when something goes wrong.
+# Header
+_, middle, _ = st.columns([2, 1, 2])
+middle.image(str(LAB / "image" / "logo.png"))
+st.markdown("<p class='lab-title'>Loan Evaluator</p>", unsafe_allow_html=True)
+st.markdown("<p class='lab-subtitle'>Five C's of Credit with Claude Agent SDK</p>", unsafe_allow_html=True)
+st.divider()
 
-st.info("This app is not built yet. Follow the steps in README.md.")
+# Sidebar
+default_model = os.getenv("CLAUDE_MODEL")
+with st.sidebar:
+    st.header("Solutions Scope")
+    st.selectbox("Application", ["Lab 2: Loan Evaluator"])
+    model = st.selectbox(
+        "Claude model",
+        MODELS,
+        index=MODELS.index(default_model) if default_model in MODELS else 0,
+    )
+    st.selectbox("Framework", ["Claude Agent SDK"])
+    if st.button("Clear/Reset"):
+        st.session_state.clear()
+        st.rerun()
+    st.write("Classroom practice only. Not for real lending decisions.")
+
+main(model)
