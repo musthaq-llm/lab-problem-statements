@@ -24,36 +24,25 @@ Use Claude Code Desktop to build a tool that scores a resume the same way every 
 | `sample-resumes/` | Five fictional resumes (PDF and DOCX) |
 | `configuration/scoring_guidelines.json` | Sample scoring rules |
 | `output-format/` | Result template and one example |
-| `prompts/build_prompt.md` | Prompt for Claude Code |
+| `prompts/lab_prompts.md` | Prompts for Claude Code |
 | `requirements.txt` | Python packages |
 
 ## Steps
 
-### 1. Get the files
+1. Get the files:
 
-```
-git clone https://github.com/musthaq-llm/lab-problem-statements.git
-cd lab-problem-statements/03-resume-scorer
-python -m pip install -r requirements.txt
-```
+   ```
+   git clone https://github.com/musthaq-llm/lab-problem-statements.git
+   ```
 
-### 2. Open the folder
-
-Open Claude Code Desktop and select the **Code** tab (the **</>** icon). Choose **This computer**, select **Choose folder** and open `03-resume-scorer`.
-
-### 3. Build
-
-Paste the prompt from `prompts/build_prompt.md`. Read the plan, then ask Claude to build the tool.
-
-### 4. Run
-
-```
-python resume_scorer.py sample-resumes/resume_01.pdf
-```
-
-### 5. Test
-
-Score all five resumes as PDF and DOCX. Run the same resume three times. The result must not change.
+2. Open Claude Code Desktop and select the **Code** tab (the **</>** icon).
+3. Choose **This computer**, select **Choose folder** and open `03-resume-scorer`.
+4. Open `prompts/lab_prompts.md`. Paste the prompts into Claude Code one at a time:
+   - Prompt 1: plan
+   - Prompt 2: build
+   - Prompt 3: score one resume
+   - Prompt 4: test all resumes
+5. Check tasks 3.1 to 3.4.
 
 ## Expected output
 
