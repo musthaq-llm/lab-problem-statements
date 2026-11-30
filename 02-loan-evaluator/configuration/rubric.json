@@ -66,9 +66,9 @@
     "Otherwise, use decision_ranges."
   ],
   "decision_ranges": {
-    "Approve": "80 to 100",
-    "Approve with Conditions": "65 to less than 80",
-    "Refer": "50 to less than 65",
-    "Decline": "Less than 50"
+    "Approve": { "at_least": 80 },
+    "Approve with Conditions": { "at_least": 65, "less_than": 80 },
+    "Refer": { "at_least": 50, "less_than": 65 },
+    "Decline": { "less_than": 50 }
   }
 }

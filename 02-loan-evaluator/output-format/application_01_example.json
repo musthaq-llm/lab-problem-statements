@@ -1,0 +1,27 @@
+{
+  "document": "loan_application_01.pdf",
+  "scores": {
+    "Character": {
+      "score": 5,
+      "evidence": "The applicant repaid two earlier equipment loans in full and recorded no late payments in the past five years."
+    },
+    "Capacity": {
+      "score": 5,
+      "evidence": "Existing monthly debt payments are INR 18,000, and the proposed loan payment is INR 31,500."
+    },
+    "Capital": {
+      "score": 5,
+      "evidence": "The latest balance sheet shows owner equity of INR 2,400,000."
+    },
+    "Collateral": {
+      "score": 4,
+      "evidence": "The applicant offers two commercial ovens and a delivery van with a combined independent valuation of INR 1,750,000."
+    },
+    "Conditions": {
+      "score": 5,
+      "evidence": "The contracts run for 24 months and local demand has grown for two years in a row."
+    }
+  },
+  "total": 96,
+  "decision": "Approve"
+}
