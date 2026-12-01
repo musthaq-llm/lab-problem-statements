@@ -2,6 +2,8 @@
 
 A Streamlit web app for a small sales system on a PostgreSQL database, where a recorded sale never changes.
 
+For steps with screenshots, open [Lab_4.docx](Lab_4.docx).
+
 ## Requirements
 
 | Task | The app must |
@@ -42,6 +44,7 @@ The database is in your Colab session. It is deleted when the session ends.
 
 | File | Purpose |
 |---|---|
+| `Lab_4.docx` | Step-by-step guide |
 | `Lab_4.ipynb` | Creates the database and starts the app in Colab |
 | `database/schema.sql` | Creates the three tables (4.1) |
 | `database/permissions.sql` | Allows only adding and reading (4.4) |
