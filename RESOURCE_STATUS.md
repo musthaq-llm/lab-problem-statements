@@ -28,3 +28,13 @@
 | `scoring_guidelines.json` and job role | Sample rules, not yet approved by the company |
 | `result_template.json` and `resume_01_example.json` | Sample, based on the sample rules |
 | `lab_prompts.md` and `Lab_3.docx` | Supporting material, based on the sample rules |
+
+## Lab 04: Sales Database Operations
+
+| Resource | Status |
+|---|---|
+| Tasks 4.1 to 4.4 | Official |
+| Streamlit app and Colab notebook | Working app, format not yet approved by the company |
+| Table columns | Sample, not yet approved by the company |
+| `sample_data.sql` | Sample, fictional data |
+| PostgreSQL in the Colab session | Not yet approved by the company |

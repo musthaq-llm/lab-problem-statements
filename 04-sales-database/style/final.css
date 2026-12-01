@@ -1,0 +1,27 @@
+[data-testid="stSidebar"] {
+    background-color: #4c85e4;
+}
+
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label {
+    color: white;
+}
+
+[data-testid="stSidebar"] [data-testid="stButton"] button,
+[data-testid="stSidebar"] [data-testid="stButton"] button p {
+    background-color: #31cf31;
+    color: black;
+}
+
+p.lab-title {
+    text-align: center;
+    font-size: 25px !important;
+    margin-bottom: 0;
+}
+
+p.lab-subtitle {
+    text-align: center;
+    font-size: 18px !important;
+    color: #0b57d0;
+}
