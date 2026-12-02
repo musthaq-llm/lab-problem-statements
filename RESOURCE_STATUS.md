@@ -38,3 +38,11 @@
 | Table columns | Sample, not yet approved by the company |
 | `sample_data.sql` | Sample, fictional data |
 | PostgreSQL in the Colab session | Not yet approved by the company |
+
+## Lab 07: Claude API Practice
+
+| Resource | Status |
+|---|---|
+| Tasks 7.1 to 7.5 | Official |
+| Five exercise files and `common.py` | Supporting material, tested with a real API key |
+| `Lab_7.docx` | Guide |

@@ -10,6 +10,7 @@ Practical lab exercises for university students using Claude.
 | 02 Loan Evaluator | [02-loan-evaluator](02-loan-evaluator/README.md) |
 | 03 Resume Scorer | [03-resume-scorer](03-resume-scorer/README.md) |
 | 04 Sales Database Operations | [04-sales-database](04-sales-database/README.md) |
+| 07 Claude API Practice | [07-claude-api-practice](07-claude-api-practice/README.md) |
 
 ## Get started
 
