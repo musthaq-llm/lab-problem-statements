@@ -1,0 +1,13 @@
+product_id,product_name,category,unit_price_inr,unit_cost_inr
+P01,Notebook A5,Stationery,60,32
+P02,Gel Pen Pack,Stationery,90,45
+P03,Desk Organizer,Stationery,450,260
+P04,School Backpack,Bags,1200,700
+P05,Laptop Sleeve,Bags,850,480
+P06,Travel Duffel,Bags,2200,1350
+P07,USB-C Cable,Electronics,350,150
+P08,Wireless Mouse,Electronics,900,520
+P09,Power Bank,Electronics,1800,1150
+P10,Water Bottle,Kitchen,350,180
+P11,Lunch Box,Kitchen,500,270
+P12,Coffee Mug,Kitchen,250,110

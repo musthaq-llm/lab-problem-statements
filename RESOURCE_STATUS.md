@@ -39,6 +39,25 @@
 | `sample_data.sql` | Sample, fictional data |
 | PostgreSQL in the Colab session | Not yet approved by the company |
 
+## Lab 05: Eleven Prompting Techniques
+
+| Resource | Status |
+|---|---|
+| Tasks 5.1 to 5.4 | Official |
+| `quarterly_financials.csv` | Sample, fictional data. The company's spreadsheet is pending |
+| The eleven techniques and their prompts | Sample. The PDF names only zero-shot and directional-stimulus |
+| `Lab_5.docx` | Guide for Claude Code Desktop, tested with it |
+
+## Lab 06: Prompt-Writing Challenge
+
+| Resource | Status |
+|---|---|
+| Tasks 6.1 to 6.4 | Official |
+| Sales workbook (`orders.csv`, `products.csv`, `customers.csv`) | Sample, fictional data. The company's workbook is pending |
+| The 25 questions and their techniques | Sample. The company's questions are pending |
+| Answer key | Sample, kept by the instructor. Not in this repository |
+| `Lab_6.docx` | Guide for Claude Code Desktop, tested with it |
+
 ## Lab 07: Claude API Practice
 
 | Resource | Status |
